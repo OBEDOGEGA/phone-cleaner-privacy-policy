@@ -1,0 +1,344 @@
+# **PRIVACY POLICY FOR SMART CLEANER PRO**
+
+**Last Updated:** 1/1/2026
+
+## **1. INTRODUCTION**
+
+Smart Cleaner Pro ("we," "our," or "the App") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application Smart Cleaner Pro (hereinafter referred to as "the App").
+
+Please read this Privacy Policy carefully. **IF YOU DO NOT AGREE WITH THE TERMS OF THIS PRIVACY POLICY, PLEASE DO NOT ACCESS THE APP.**
+
+## **2. INFORMATION WE COLLECT**
+
+### **A. INFORMATION WE COLLECT AUTOMATICALLY**
+
+When you use our App, we may automatically collect certain information about your device and usage patterns. This includes:
+
+1. **Device Information:**
+   - Device model and manufacturer
+   - Operating system version
+   - Unique device identifiers (Advertising ID)
+   - Screen resolution and display settings
+   - Battery level and health information
+   - Available storage space
+   - RAM usage statistics
+
+2. **Usage Information:**
+   - App usage frequency and duration
+   - Features accessed within the App
+   - Cleaning activities performed
+   - Storage optimization results
+   - Error logs and crash reports
+   - Interaction with advertisements
+
+3. **Performance Data:**
+   - CPU and memory usage statistics
+   - Battery consumption patterns
+   - Network speed test results
+   - App performance metrics
+
+### **B. INFORMATION YOU PROVIDE DIRECTLY**
+
+We may collect information that you voluntarily provide when using certain features:
+
+1. **Whitelist Preferences:** Apps you choose to exclude from cleaning/optimization
+2. **Settings Preferences:** Your chosen app settings and configurations
+3. **User Feedback:** Any feedback or reports you submit through the App
+
+### **C. INFORMATION COLLECTED BY THIRD-PARTY SERVICES**
+
+The App uses third-party services that may collect information used to identify you:
+
+**Google AdMob:** 
+- Advertising ID
+- Device information
+- IP address
+- Interaction with ads
+- Location data (generalized)
+
+**Google Firebase Analytics:**
+- App usage statistics
+- Feature interaction data
+- Crash reports
+- Performance metrics
+
+## **3. HOW WE USE YOUR INFORMATION**
+
+We use the collected information for the following purposes:
+
+1. **Core App Functionality:**
+   - Scan and analyze device storage
+   - Clean junk files and optimize storage
+   - Monitor battery usage and performance
+   - Manage installed applications
+   - Boost device memory and performance
+
+2. **Improvement & Development:**
+   - Analyze usage patterns to improve features
+   - Fix bugs and optimize performance
+   - Develop new tools and functionalities
+   - Personalize user experience
+
+3. **Advertising:**
+   - Display relevant advertisements
+   - Measure ad performance
+   - Prevent fraudulent ad clicks
+   - Frequency capping (limiting ad exposure)
+
+4. **Analytics:**
+   - Understand user engagement
+   - Track feature popularity
+   - Monitor app stability
+   - Generate aggregated usage statistics
+
+## **4. DATA PROCESSING AND STORAGE**
+
+### **A. LOCAL PROCESSING**
+- All device scanning and cleaning operations are performed **LOCALLY** on your device
+- We **DO NOT** upload your personal files, photos, documents, or sensitive data to our servers
+- File analysis occurs entirely on your device using local algorithms
+
+### **B. DATA STORAGE**
+- User preferences and settings are stored locally on your device
+- Cleaning history and statistics are stored locally using SQLite database
+- Analytics data is anonymized and aggregated before transmission
+- Advertising data is handled according to Google's privacy policies
+
+### **C. DATA RETENTION**
+- Local data is retained until you uninstall the App or clear app data
+- Analytics data is retained for 14 months in Firebase
+- Advertising data retention follows Google AdMob policies
+
+## **5. THIRD-PARTY SERVICES**
+
+### **A. GOOGLE ADMOB**
+Our App uses Google AdMob to display advertisements. AdMob may collect and use data as described in their privacy policy: [https://policies.google.com/privacy](https://policies.google.com/privacy)
+
+**AdMob Data Collection Includes:**
+- Advertising ID
+- Device type and model
+- IP address (for geographic targeting)
+- Interaction with advertisements
+- Ad performance metrics
+
+**Your Choices Regarding AdMob:**
+- You can reset your Advertising ID through Android Settings
+- You can opt-out of personalized ads in Android Settings
+- You can manage ad preferences in your Google Account settings
+
+### **B. FIREBASE ANALYTICS**
+We use Firebase Analytics to understand app usage. Firebase's privacy policy can be found at: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+
+### **C. OTHER THIRD-PARTY SERVICES**
+- **MPAndroidChart:** Local charting library (no data collection)
+- **Lottie:** Animation library (no data collection)
+- **Room Database:** Local database (no data collection)
+
+## **6. PERMISSIONS EXPLAINED**
+
+The App requests the following permissions:
+
+1. **READ_EXTERNAL_STORAGE / WRITE_EXTERNAL_STORAGE**
+   - **Purpose:** To scan for junk files, analyze storage, and clean unnecessary files
+   - **What we access:** Cache files, temporary files, residual files, APK files
+   - **What we DON'T access:** Personal photos, documents, sensitive files (except with explicit user action for specific tools)
+   - **User Control:** You can deny this permission, but cleaning features will be limited
+
+2. **PACKAGE_USAGE_STATS**
+   - **Purpose:** To identify battery-draining apps and optimize performance
+   - **What we access:** App usage statistics, battery consumption data
+   - **User Control:** Requires manual enabling in Android Settings
+
+3. **GET_PACKAGE_SIZE**
+   - **Purpose:** To analyze app sizes for management features
+   - **What we access:** Installed app size information
+
+4. **INTERNET & ACCESS_NETWORK_STATE**
+   - **Purpose:** To load advertisements and send analytics data
+   - **What we access:** Network connectivity status
+
+## **7. CHILDREN'S PRIVACY**
+
+**Our App is NOT directed to children under 13 years of age.**
+
+- We do not knowingly collect personal information from children under 13
+- If you are a parent or guardian and believe your child has provided us with personal information, please contact us
+- We comply with the Children's Online Privacy Protection Act (COPPA)
+- Our ads are configured with MaxAdContentRating.G (General Audiences)
+
+## **8. DATA SECURITY**
+
+We implement reasonable security measures to protect your information:
+
+1. **Local Data Security:**
+   - All sensitive operations occur locally on device
+   - No transmission of personal files to external servers
+   - Secure storage using Android's internal storage system
+
+2. **Network Security:**
+   - Encrypted connections for all network communications
+   - Secure API endpoints for analytics and ads
+   - Regular security updates for all third-party libraries
+
+3. **Limitations:**
+   - No method of electronic transmission or storage is 100% secure
+   - We cannot guarantee absolute security of information
+
+## **9. USER RIGHTS AND CHOICES**
+
+### **A. ACCESS AND CONTROL**
+You have the right to:
+
+1. **Opt-out of personalized ads** through Android Settings
+2. **Reset Advertising ID** in Google Settings
+3. **Review permissions** granted to the App
+4. **Clear app data** at any time through Android Settings
+5. **Uninstall the App** to remove all local data
+
+### **B. GDPR RIGHTS (EU USERS)**
+If you are in the European Economic Area, you have:
+
+1. **Right to Access:** Request copies of your personal data
+2. **Right to Rectification:** Request correction of inaccurate data
+3. **Right to Erasure:** Request deletion of your personal data
+4. **Right to Restrict Processing:** Request restriction of data processing
+5. **Right to Data Portability:** Request transfer of your data
+6. **Right to Object:** Object to our processing of your data
+
+### **C. CCPA RIGHTS (CALIFORNIA USERS)**
+California residents have:
+
+1. **Right to Know:** What personal information is collected
+2. **Right to Delete:** Request deletion of personal information
+3. **Right to Opt-Out:** Opt-out of sale of personal information
+4. **Right to Non-Discrimination:** Not receive discriminatory treatment
+
+**To exercise these rights, contact us at:** [Your Contact Email]
+
+## **10. ADVERTISING AND ANALYTICS**
+
+### **A. ADVERTISEMENTS**
+- The App is free and supported by advertisements
+- We use Google AdMob to serve ads
+- Ads may be targeted based on device information and usage patterns
+- You can opt-out of personalized advertising in your device settings
+
+### **B. ANALYTICS**
+- We use Firebase Analytics to improve the App
+- Analytics data is aggregated and anonymized
+- No personally identifiable information is included in analytics
+
+## **11. DATA SHARING AND DISCLOSURE**
+
+We do **NOT** sell, trade, or rent your personal information to third parties. We may share information:
+
+1. **With Service Providers:** Google (AdMob, Firebase) for advertising and analytics
+2. **For Legal Compliance:** When required by law or legal process
+3. **To Protect Rights:** To protect our rights, privacy, safety, or property
+4. **Business Transfers:** In connection with a merger, acquisition, or asset sale
+
+## **12. INTERNATIONAL DATA TRANSFERS**
+
+- Our App is operated globally
+- Data may be transferred to and processed in countries other than your own
+- We ensure appropriate safeguards are in place for international transfers
+- Google's services comply with international data protection standards
+
+## **13. CHANGES TO THIS PRIVACY POLICY**
+
+We may update this Privacy Policy from time to time:
+
+- We will notify you of changes by updating the "Last Updated" date
+- Material changes will be communicated through the App or via email
+- Continued use of the App after changes constitutes acceptance
+
+## **14. CONTACT INFORMATION**
+
+If you have questions or concerns about this Privacy Policy, please contact us at:
+
+**Email:** [Your Contact Email]  
+**Subject Line:** Privacy Policy Inquiry - Smart Cleaner Pro
+
+**Response Time:** We aim to respond to privacy inquiries within 7 business days.
+
+## **15. ADDITIONAL DISCLOSURES**
+
+### **A. NO SENSITIVE DATA COLLECTION**
+We do **NOT** collect:
+- Passwords or authentication credentials
+- Financial information
+- Health information
+- Precise location data
+- Contact lists or messages
+- Photos or personal media (unless explicitly selected for duplicate file finding feature)
+- Browsing history or search history
+
+### **B. TRANSPARENCY IN OPERATIONS**
+- All cleaning operations are transparently displayed
+- You can review what files will be deleted before cleaning
+- No hidden or background data collection
+- Clear indication of advertisement placements
+
+### **C. USER CONTROL**
+- You can disable individual features
+- Permission requests include clear explanations
+- Ad frequency is capped to prevent intrusion
+- Option to temporarily disable ads through rewarded actions
+
+## **16. APP-SPECIFIC DISCLOSURES**
+
+### **A. STORAGE SCANNING**
+- Scans only common cache and junk file locations
+- Never accesses personal documents without explicit permission
+- File deletion requires user confirmation
+
+### **B. BATTERY OPTIMIZATION**
+- Uses Android's built-in UsageStatsManager API
+- Only identifies apps with high battery consumption
+- Never modifies system settings without user consent
+
+### **C. APP MANAGEMENT**
+- Lists installed applications with size information
+- Requires explicit user action for uninstallation
+- Never automatically uninstalls or modifies apps
+
+## **17. COMPLIANCE WITH GOOGLE PLAY POLICIES**
+
+This App complies with:
+- Google Play Developer Policy
+- Families Policy Requirements
+- AdMob Program Policies
+- User Data Policies
+- Promoted Apps Policy
+
+## **18. ACKNOWLEDGEMENT**
+
+BY USING THE APP, YOU ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTOOD THIS PRIVACY POLICY AND AGREE TO ITS TERMS.
+
+---
+
+## **APPENDIX: TECHNICAL DETAILS**
+
+### **Data Flow Diagram:**
+```
+User Device → Local Processing → [Optional] Anonymized Analytics → Firebase
+                              → [Optional] Ad Requests → AdMob
+```
+
+### **Data Minimization:**
+We follow data minimization principles:
+- Collect only what is necessary
+- Process locally when possible
+- Anonymize before transmission
+- Regular data purging
+
+### **Security Measures:**
+- HTTPS for all network communications
+- Regular security updates
+- Third-party library vetting
+- Input validation and sanitization
+- Error handling without exposing sensitive data
+
+---
+
+**This Privacy Policy is effective as of 1/1/2026 and supersedes all previous versions.
